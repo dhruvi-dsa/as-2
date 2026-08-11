@@ -1,0 +1,6 @@
+print("Twinkle,twinkle,little star,")
+print("\n\t How I wonder What you are!")
+print("\n\t\t Up above the world so high,")
+print("\n\t\t Like a diamond in the sky.")
+print("\n Twinkle,twinkle,litte star,")
+print("\n\t How I wonder what you are.")
